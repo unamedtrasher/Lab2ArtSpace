@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:gravity="center_horizontal">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:letterSpacing="0.16" android:text="@string/medium" android:textSize="12sp"
+        android:fontFamily="sans-serif-medium" android:textColor="@color/gold"/>
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite" android:layout_marginTop="8dp" android:gravity="center"
+        android:fontFamily="serif" android:textSize="27sp" android:textColor="@color/ink"/>
+    <TextView android:id="@+id/credit" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center" android:textSize="16sp"
+        android:textColor="@color/muted"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:layout_marginBottom="16dp" android:baselineAligned="false">
+        <Button android:id="@+id/previous" style="@style/NavButton"
+            android:layout_marginEnd="6dp" android:text="@string/previous"/>
+        <Button android:id="@+id/next" style="@style/NavButton"
+            android:layout_marginStart="6dp" android:text="@string/next"/>
+    </LinearLayout>
+</LinearLayout>
