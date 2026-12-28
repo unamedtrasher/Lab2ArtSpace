@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:paddingTop="12dp" android:paddingBottom="12dp">
+    <ImageView android:layout_width="32dp" android:layout_height="32dp"
+        android:importantForAccessibility="no" android:src="@drawable/gallery_icon"/>
+    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:fontFamily="serif" android:textSize="24sp"
+        android:textColor="@color/ink" android:text="@string/app_name"/>
+    <TextView android:id="@+id/counter" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium" android:letterSpacing="0.08"
+        android:textColor="@color/pine" android:textSize="15sp"/>
+</LinearLayout>

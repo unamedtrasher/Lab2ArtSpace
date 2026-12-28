@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/gallery" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:baselineAligned="false">
+    <ImageView android:id="@+id/painting" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="match_parent" android:layout_margin="12dp" android:scaleType="fitCenter"/>
+    <ScrollView android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+        android:layout_marginEnd="12dp" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <include layout="@layout/header"/>
+            <Space android:layout_width="match_parent" android:layout_height="8dp" android:layout_weight="1"/>
+            <include layout="@layout/details"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

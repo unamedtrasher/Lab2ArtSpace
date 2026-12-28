@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="artist">Vincent van Gogh</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="counter">%1$02d / %2$02d</string>
+    <string name="credit">%1$s  ·  %2$d</string>
+    <string name="medium">OIL ON CANVAS</string>
+    <string name="field">Wheat Field with Cypresses</string>
+    <string name="field_description">Dark cypresses above a golden field under swirling clouds.</string>
+    <string name="irises">Irises</string>
+    <string name="irises_description">Blue irises in a white pitcher on a green table.</string>
+    <string name="portrait">Self-Portrait with a Straw Hat</string>
+    <string name="portrait_description">A red-bearded artist in a yellow straw hat and blue coat.</string>
+    <string name="flowers">Sunflowers</string>
+    <string name="flowers_description">Two cut sunflowers with curled golden petals against a blue background.</string>
+    <string name="cradle">La Berceuse</string>
+    <string name="cradle_description">A woman in green holds a cradle cord against floral wallpaper.</string>
+</resources>
